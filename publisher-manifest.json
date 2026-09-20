@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c447c949d5b5cb10922e15cd",
+  "owner": "bmayjvtaa",
+  "repo": "page-b482c53299999097d4defc25",
+  "title": "fnf",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "b482c53299999097d4defc25",
+      "a": "fnf",
+      "b": "2027官方最新地址导航",
+      "entity": "fnf",
+      "brand": "fnf",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "f45b85a529010bd1a01bdb3c2bd03f6977ae8544219139f38ce859ca473804e4",
+      "content": {
+        "primary_entity": "fnf",
+        "keyword1": "fnf",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按系统挑选适配客户端，导入订阅后即可使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐、配好订阅，就能按自己的节奏使用 fnf。",
+          "AI_CLOSING_TITLE": "订阅到手，连接随行",
+          "AI_DESCRIPTION": "，它提供基础版、旗舰版和团队版三档订阅，按设备数量和月流量区分，方便个人、小团队或家庭按需选择。基础版适合一两台设备日常浏览，旗舰版增加设备数并优化游戏与流媒体线路，团队版面向多设备与定制路由需求。按年付比按月付更划算，订阅导入后按客户端文档配置即可使用。",
+          "AI_FEATURES_INTRO": "从套餐额度、设备数量和订阅周期三个角度考虑。",
+          "AI_FEATURES_TITLE": "为什么这样选",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备，旗舰版 300GB、5 台，团队版 1000GB、20 台。",
+          "AI_FEATURE_TEXT_2": "先数常用设备：手机、平板、电脑与路由器，总量不要超过套餐上限。",
+          "AI_FEATURE_TEXT_3": "按月付灵活，按年付更省；基础版年付 150 元，旗舰版 350 元，团队版 850 元。",
+          "AI_FEATURE_TITLE_1": "套餐梯度",
+          "AI_FEATURE_TITLE_2": "设备盘点",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到订阅可用。",
+          "AI_GUIDE_TITLE": "使用流程",
+          "AI_HERO_INTRO": "fnf 面向需要稳定海外访问的个人与团队，提供基础版、旗舰版和团队版三档订阅，按设备数量与月流量区分，支持流媒体解锁与游戏线路优化，按月或按年付费，选定后按客户端文档导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选套餐",
+          "AI_HIGHLIGHT_1": "三档订阅覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "月流量与设备数清晰可选",
+          "AI_HIGHLIGHT_3": "按年付比按月付更划算",
+          "AI_PLANS_INTRO": "基础版 100GB、3 台设备，年付 150 元；旗舰版 300GB、5 台设备，年付 350 元；团队版 1000GB、20 台设备，年付 850 元。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量预估，在基础版、旗舰版、团队版中选择合适档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备上限、流量额度与线路说明，确认满足日常使用需求。",
+          "AI_STEP_TEXT_3": "按所用系统下载对应客户端，依客户端文档导入订阅，完成配置后连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "确认适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "fnf 套餐，按需选",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "fnf 有哪些套餐可选？",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB、3台设备；旗舰版每月300GB、5台设备并含IPLC专线；团队版每月1000GB、20台设备且支持企业定制路由。",
+          "AI_FAQ_QUESTION_2": "如何把订阅导入到客户端？",
+          "AI_FAQ_ANSWER_2": "在对应客户端中新建订阅配置，粘贴订阅链接并更新节点列表，再选择延迟合适的节点连接。具体步骤以客户端文档为准。",
+          "AI_FAQ_QUESTION_3": "一个账号可以同时登录几台设备？",
+          "AI_FAQ_ANSWER_3": "同时在线数取决于套餐：基础版3台，旗舰版5台，团队版20台。超出数量时新设备可能无法同时连接。",
+          "AI_FAQ_QUESTION_4": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_4": "年付价格更省，例如基础版年付¥150、旗舰版年付¥350、团队版年付¥850。年付一次性支付，流量仍按月计算。",
+          "AI_FAQ_QUESTION_5": "旗舰版的IPLC专线适合什么场景？",
+          "AI_FAQ_ANSWER_5": "IPLC专线侧重游戏加速与低延迟需求，适合对连接稳定性较敏感的用户，同时旗舰版提供原生流媒体解锁与优先工单支持。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hndaocaorenly.cn",
+    "host": "hndaocaorenly.cn"
+  },
+  "file_hashes": {
+    "index.html": "9e4ba8e3875931224679985606a2af3526e6831c6748772a97368afa1e55a9fc",
+    "sitemap.xml": "2e170863ac1fcaa0c3cf0457d4a55b3df8c636a1acd2fe91f8efa1f98db350ca",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "9896d3e4f32e715572ae713ebcab2ac15daf2dbeb206ac0c0222dde76b1f45e4",
+    "robots.txt": "ce5a9c8bea4c4bde152eb378e2746c57c220f63d861c4ce5a05a2cab75c4090a",
+    "9bb5257a0d98755ad26c50c9d63d76f3.txt": "de46b6f48919ece1c0b24eef3fa568d32cd05b97392ddc7ee5b28b26e3e380f1"
+  },
+  "revision": "8a4583b50fd67f6de582fe33c221f5323de7be694c3e0a7c9d935d7399ed8f82"
+}
